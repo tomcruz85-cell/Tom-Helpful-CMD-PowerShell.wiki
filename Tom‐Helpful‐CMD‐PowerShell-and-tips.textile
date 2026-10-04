@@ -12,28 +12,24 @@ CMD (Run as administrator)
 
 ***
 
-### Makes Windows run better by clearing Windows temporary files and restart the update services:
+### Makes Windows run better by clearing Windows temporary files (local and user), deleting prefetch, removing all old windows updates, and restart the update services:
 
-<pre><code>@echo off</code></pre>
+*How to run:*
+_Copy all commands and paste in to CMD as Administrator_
 
-<pre><code>del C:\Windows\temp\*.*/s/q</code></pre>
-
-<pre><code>del C:\Windows\prefetch\*.*/s/q</code></pre>
-
-<pre><code>net stop bits</code></pre>
-
-<pre><code>net stop wuauserv</code></pre>
-
-<pre><code>del C:\Windows\SoftwareDistribution\*.*/s/q</code></pre>
-
-<pre><code>net start bits</code></pre>
-
-<pre><code>net start wuauserv</code></pre>
-
-
+* @echo off
+* del C:\Windows\temp\*.*/s/q
+* del C:\Windows\prefetch\*.*/s/q
+* net stop bits
+* net stop wuauserv
+* del C:\Windows\SoftwareDistribution\*.*/s/q
+* net start bits
+* net start wuauserv
 
 **NOTE:**
 Run only when Windows Update is not in progress. Windows rebuilds these caches as needed; clearing Prefetch can temporarily slow app launches, and clearing the update cache may require files to be downloaded again.
+
+***
 
 ## Run these other commands for Windows Command Prompt (cmd), PowerShell, or Run commands as an Administrator to diagnose and fix a slow computer:
 
