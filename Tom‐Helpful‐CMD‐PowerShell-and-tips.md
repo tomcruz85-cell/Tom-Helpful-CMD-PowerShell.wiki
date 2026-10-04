@@ -5,9 +5,9 @@ _Restart Windows Explorer:_
 Stop-Process -Name explorer -Force; Start-Process explorer
 ```
 
-CMD (Run as administrator)
-
 ---
+
+CMD (Run as administrator)
 
 The code block below makes Windows run better by clearing Windows temporary files and restarting the update services. I usually make this into a .BAT file and create a local rule/policy, in task scheduler, using local admin (or domain admin) credentials, to run weekly at a specific time. @echo off makes it a silent task to run in the background.
 
@@ -32,7 +32,9 @@ Run only when Windows Update is not in progress. Windows rebuilds these caches a
 
 *Run these other commands for Windows Command Prompt (cmd), PowerShell, or Run commands as an Administrator to diagnose and fix a slow computer:*
 
-1. System File & Image Repair Commands– Scans and repairs corrupted or missing Windows system files.
+---
+
+**1. System File & Image Repair Commands– Scans and repairs corrupted or missing Windows system files.**
 
 ```
 sfc /scannow
@@ -44,7 +46,7 @@ DISM.exe /Online /Cleanup-image /Restorehealth
 
 – Repairs the underlying Windows system image and component store used by the file checker.
 
-2. Hard Drive & Storage Commands
+**2. Hard Drive & Storage Commands**
 
 ```
 chkdsk /f /r
@@ -53,18 +55,22 @@ chkdsk /f /r
 – Checks your storage drive for file system errors and bad sectors (may require a system restart).
 
 ```
-cleanmgr
+Disk Cleanup:
+
+`cleanmgr` 
 ```
 
 – Opens the built-in Disk Cleanup utility to remove temporary files, system cache, and junk data.
 
 ```
-defrag C: /o
+Run Disk Defragmentation:
+
+`defrag C: /o`
 ```
 
 (or defrag C: for HDDs) – Optimizes and defragments drive performance.
 
-3. Network & Diagnostic Commands
+**3. Network & Diagnostic Commands**
 
 - 
 
