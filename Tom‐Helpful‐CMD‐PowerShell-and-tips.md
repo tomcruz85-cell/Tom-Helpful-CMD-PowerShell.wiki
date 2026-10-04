@@ -105,3 +105,4 @@ _**Use this HTML to make Github stop using wrap around text in code:**_
 Your very long line of code that you do not want to wrap goes here...
 </pre>
 ```
+In your GitHub Wiki, paste the text below and put your CMD/PowerShell commands/scripts between the HTML, to stop the wrap around native wrap around formatting - just replace "Your very long line of code that you do not want to wrap goes here..." with your code/scripts.
