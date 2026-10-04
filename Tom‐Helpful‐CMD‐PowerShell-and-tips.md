@@ -73,7 +73,6 @@ Run Disk Defragmentation:
 
 **3. Network & Diagnostic Commands**
 
-- 
 
 ```
 ipconfig /flushdns
@@ -81,7 +80,6 @@ ipconfig /flushdns
 
 – Clears the DNS resolver cache if slow loading is network-related.
 
-- 
 
 ```
 netsh winsock reset
@@ -89,7 +87,6 @@ netsh winsock reset
 
 – Resets network socket catalogs to fix slow or dropped connections.
 
-- 
 
 ```
  powercfg /energy
