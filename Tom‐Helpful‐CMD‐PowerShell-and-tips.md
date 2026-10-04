@@ -60,14 +60,13 @@ Disk Cleanup:
 cleanmgr
 ```
 
-– Opens the built-in Disk Cleanup utility to remove temporary files, system cache, and junk data.
+* Opens the built-in Disk Cleanup utility to remove temporary files, system cache, and junk data.
 
 Run Disk Defragmentation:
 ```
 defrag C: /o
 ```
-
-(or defrag C: for HDDs) – Optimizes and defragments drive performance.
+* (or defrag C: for HDDs) – Optimizes and defragments drive performance.
 
 **3. Network & Diagnostic Commands**
 
@@ -75,29 +74,27 @@ defrag C: /o
 ```
 ipconfig /flushdns
 ```
-
-– Clears the DNS resolver cache if slow loading is network-related.
+* Clears the DNS resolver cache if slow loading is network-related.
 
 
 ```
 netsh winsock reset
 ```
-
-– Resets network socket catalogs to fix slow or dropped connections.
-
+* Resets network socket catalogs to fix slow or dropped connections.
 
 ```
  powercfg /energy
 ```
-
-– Generates a power efficiency report to spot background apps or drivers draining hardware resources.
+* Generates a power efficiency report to spot background apps or drivers draining hardware resources.
 
 4. Use Windows + R to open these programs:
 
-- msconfig
+```
+msconfig
+```
+* Opens System Configuration to manage startup programs and boot options.
 
-– Opens System Configuration to manage startup programs and boot options.
-
-- services.msc
-
-– Opens the Services panel to disable unneeded background services.
+```
+services.msc
+```
+* Opens the Services panel to disable unneeded background services.
