@@ -56,11 +56,17 @@ Run only when Windows Update is not in progress. Windows rebuilds these caches a
 
 # 3. Network & Diagnostic Commands
 
-• ipconfig /flushdns – Clears the DNS resolver cache if slow loading is network-related.
-• netsh winsock reset – Resets network socket catalogs to fix slow or dropped connections.
-• powercfg /energy – Generates a power efficiency report to spot background apps or drivers draining hardware resources.
+• <pre><code>ipconfig /flushdns</code></pre> 
+– Clears the DNS resolver cache if slow loading is network-related.
+• <pre><code>netsh winsock reset</code></pre> 
+– Resets network socket catalogs to fix slow or dropped connections.
+•<pre><code> powercfg /energy</code></pre> 
+– Generates a power efficiency report to spot background apps or drivers draining hardware resources.
 
 # 4. Use Windows + R to open these programs:
 
-• msconfig – Opens System Configuration to manage startup programs and boot options.
-• services.msc – Opens the Services panel to disable unneeded background services.
+•*msconfig *
+– Opens System Configuration to manage startup programs and boot options.
+
+• *services.msc *
+– Opens the Services panel to disable unneeded background services.
