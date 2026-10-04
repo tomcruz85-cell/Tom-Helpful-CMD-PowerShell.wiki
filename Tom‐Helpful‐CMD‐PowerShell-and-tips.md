@@ -31,9 +31,9 @@ net start wuauserv
 
 Run only when Windows Update is not in progress. Windows rebuilds these caches as needed; clearing Prefetch can temporarily slow app launches, and clearing the update cache may require files to be downloaded again.
 
-*Run these other commands for Windows Command Prompt (cmd), PowerShell, or Run commands as an Administrator to diagnose and fix a slow computer:*
-
 ---
+
+*Run these other commands for Windows Command Prompt (cmd), PowerShell, or Run commands as an Administrator to diagnose and fix a slow computer:*
 
 **1. System File & Image Repair Commands– Scans and repairs corrupted or missing Windows system files.**
 
