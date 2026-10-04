@@ -101,6 +101,8 @@ services.msc
 
 _**Use this HTML to make Github stop using wrap around text in code:**_
 
-<pre style="white-space: pre; overflow-x: auto;">
-Your very long line of code that you do not want to wrap goes here...
-</pre>
+`<pre style="white-space: pre; overflow-x: auto;">`
+
+`Your very long line of code that you do not want to wrap goes here...`
+
+`</pre>`
