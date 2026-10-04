@@ -9,7 +9,7 @@ CMD (Run as administrator)
 
 ---
 
-The code block below makes Windows run better by clearing Windows temporary files and restart the update services. I usually make this into a .BAT file and create a local rule/policy, in task scheduler, using local admin (or domain admin) credentials, to run weekly at a specific time. @echo off makes it a silent task to run in the background.
+The code block below makes Windows run better by clearing Windows temporary files and restarting the update services. I usually make this into a .BAT file and create a local rule/policy, in task scheduler, using local admin (or domain admin) credentials, to run weekly at a specific time. @echo off makes it a silent task to run in the background.
 
 However, all the commands (excluding @echo off) can be run separately in CMD as administrator.
 
