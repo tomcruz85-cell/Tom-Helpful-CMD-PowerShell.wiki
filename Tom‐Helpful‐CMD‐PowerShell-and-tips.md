@@ -40,12 +40,12 @@ Run only when Windows Update is not in progress. Windows rebuilds these caches a
 ```
 sfc /scannow
 ```
+- A built-in Windows utility that scans, detects, and automatically repairs corrupted system files, using a healthy backup copy to resolve issues like crashes, frozen apps, and update failures.
 
 ```
 DISM.exe /Online /Cleanup-image /Restorehealth
 ```
-
-– Repairs the underlying Windows system image and component store used by the file checker.
+* Repairs the underlying Windows system image and component store used by the file checker.
 
 **2. Hard Drive & Storage Commands**
 
