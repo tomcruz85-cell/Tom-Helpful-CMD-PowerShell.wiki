@@ -65,8 +65,8 @@ Run only when Windows Update is not in progress. Windows rebuilds these caches a
 
 # 4. Use Windows + R to open these programs:
 
-•*msconfig *
+• msconfig
 – Opens System Configuration to manage startup programs and boot options.
 
-• *services.msc *
+• services.msc 
 – Opens the Services panel to disable unneeded background services.
