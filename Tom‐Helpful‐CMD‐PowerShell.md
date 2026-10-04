@@ -1,4 +1,4 @@
-_**Has all the helpful items I use for my job here for use in cmd and powershell**_
+_**Has helpful items I use for my job here for use in cmd and powershell**_
 
 ***
 
