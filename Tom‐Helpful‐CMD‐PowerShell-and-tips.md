@@ -55,18 +55,16 @@ chkdsk /f /r
 
 – Checks your storage drive for file system errors and bad sectors (may require a system restart).
 
-```
 Disk Cleanup:
-
-`cleanmgr` 
+```
+cleanmgr
 ```
 
 – Opens the built-in Disk Cleanup utility to remove temporary files, system cache, and junk data.
 
-```
 Run Disk Defragmentation:
-
-`defrag C: /o`
+```
+defrag C: /o
 ```
 
 (or defrag C: for HDDs) – Optimizes and defragments drive performance.
