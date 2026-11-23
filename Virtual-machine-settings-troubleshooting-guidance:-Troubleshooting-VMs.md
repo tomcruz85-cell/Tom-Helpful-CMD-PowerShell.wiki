@@ -1,6 +1,9 @@
 # Summary
 Use this guide to troubleshoot issues that affect virtual machine (VM) settings in Hyper-V environments. VM settings affect not only how VMs function, but also how effectively you can manage them. This article includes a structured troubleshooting checklist, solutions for common issues, and data collection guidance to help you resolve VM settings problems efficiently.
 
+**NOTE:**
+`Tools and logs and tools may varies from tool to tool (AWS,Azure, Hyper V, Etc...). However, the troubleshooting process remains about the same.`
+
 This article applies to the following scenarios:
 
 Hyper-V hosts that run on Windows Server
