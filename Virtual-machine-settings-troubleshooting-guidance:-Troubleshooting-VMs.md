@@ -4,7 +4,7 @@ Use this guide to troubleshoot issues that affect virtual machine (VM) settings 
 **NOTE:**
 `Tools and logs and tools may varies from tool to tool (AWS,Azure, Hyper V, Etc...). However, the troubleshooting process remains about the same.`
 
-This article applies to the following scenarios:
+### This article applies to the following scenarios:
 
 Hyper-V hosts that run on Windows Server
 Standalone and clustered Hyper-V deployments
