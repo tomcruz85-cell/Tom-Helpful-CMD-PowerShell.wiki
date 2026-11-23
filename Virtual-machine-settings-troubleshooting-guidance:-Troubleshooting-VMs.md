@@ -61,8 +61,8 @@ For both the Hyper-V hosts and the guest VMs, use Task Manager and Performance M
 
 # Step 4: Check permissions
 To access VM settings, make sure that you belong to the Hyper-V Administrators group.
-_** Note**_
 
+_** Note**_
 `If you're running Hyper-V on a single computer (such as in a testing environment), membership in the local Administrators group is sufficient to configure VMs.`
 `***`
 
