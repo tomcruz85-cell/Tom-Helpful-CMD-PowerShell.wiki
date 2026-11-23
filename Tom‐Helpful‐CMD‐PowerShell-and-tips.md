@@ -1,11 +1,12 @@
 ***Run in PowerShell:***
 
 _Restart Windows Explorer:_
+This command comes in handy when rebooting the computer will not solve your issues with the task bar or file explorer.
 
 ```
 Stop-Process -Name explorer -Force; Start-Process explorer
 ```
-This command comes in handy when rebooting the computer will not solve your issues with the task bar or file explorer. 
+ 
 ---
 
 CMD (Run as administrator)
