@@ -10,7 +10,7 @@ Hyper-V hosts that run on Windows Server
 Standalone and clustered Hyper-V deployments
 Management tools that include Hyper-V Manager, Failover Cluster Manager, System Center Virtual Machine Manager (SCVMM), or Windows PowerShell
 
-If you're experiencing a VM settings issue, start by following the [Troubleshooting checklist](https://learn.microsoft.com/en-us/troubleshoot/windows-server/virtualization/virtual-machine-settings-troubleshooting-guidance#troubleshooting-checklist). The checklist helps you isolate the cause of the issue and resolve the most common problems before you try more advanced troubleshooting steps.
+If you're experiencing a VM settings issue, start by following the [Troubleshooting checklist](https://github.com/tomcruz85-cell/Tom-Helpful-CMD-PowerShell/wiki/Virtual-machine-settings-troubleshooting-guidance:-Troubleshooting-VMs#:~:text=Check%20the%20change%20and,data%20that%20you%20collected). The checklist helps you isolate the cause of the issue and resolve the most common problems before you try more advanced troubleshooting steps.
 
 # Troubleshooting checklist
 Before you start deep-dive troubleshooting, follow this checklist to help isolate what's causing the issue. The steps in this checklist might also help you fix the most common underlying issues.
