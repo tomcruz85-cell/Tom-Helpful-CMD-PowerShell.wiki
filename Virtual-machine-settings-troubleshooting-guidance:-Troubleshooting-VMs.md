@@ -32,7 +32,7 @@ Before you start deep-dive troubleshooting, follow this checklist to help isolat
 * VM configuration
 * Integration services
 
-Gather and review log data. Review log entries for relevant events or messages. For recommendations about which data to collect, see your starting point, review the following information:
+** - Gather and review log data. Review log entries for relevant events or messages. For recommendations about which data to collect, see your starting point, review the following information:**
 
 * System event log
 * Hyper-V event log (In Event Viewer, go to Applications and Services Logs > Microsoft > Windows > Hyper-V)
