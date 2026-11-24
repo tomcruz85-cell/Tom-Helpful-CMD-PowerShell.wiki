@@ -16,7 +16,7 @@ If you're experiencing a VM settings issue, start by following the [Troubleshoot
 Before you start deep-dive troubleshooting, follow this checklist to help isolate what's causing the issue. The steps in this checklist might also help you fix the most common underlying issues.
 
 ## Step 1: Gather information and review the symptoms
- - Check the change and maintenance history. Check for any recent changes or operational events, including the following events:
+ **- Check the change and maintenance history. Check for any recent changes or operational events, including the following events:**
 
 * Operating system updates
 * Driver or firmware changes
@@ -26,7 +26,7 @@ Before you start deep-dive troubleshooting, follow this checklist to help isolat
 * Cluster failover tasks
 * Storage migrations that affect VMs
 
- - Check host and VM versions: Make sure that the following components are up to date, and the versions are compatible with one another:
+ **- Check host and VM versions: Make sure that the following components are up to date, and the versions are compatible with one another:**
 
 * Operating system of the Hyper-V host
 * VM configuration
