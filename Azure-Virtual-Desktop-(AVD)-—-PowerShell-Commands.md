@@ -67,6 +67,39 @@ Bash
 ```
 adb -s emulator-5554 emu kill
 ```
+**Example output:**
+
+**List of devices attached**
+`emulator-5554   device`
+`emulator-5556   device`
+`emulator-5558   device`
+
+**2. Kill a specific one**
+```
+adb -s emulator-5556 emu kill
+```
+
+The number in the serial is the emulator's console port, so each instance gets its own (5554, 5556, 5558, and so on).
+
+**3. Kill all running emulators**
+
+Bash/macOS/Linux:
+```
+adb devices | grep emulator | cut -f1 | while read id; do adb -s "$id" emu kill; done
+```
+
+Windows PowerShell:
+```
+adb devices | Select-String "emulator-\d+" | ForEach-Object { adb -s ($_.Matches.Value) emu kill }
+```
+
+**Notes:**
+
+This only works on emulators. Physical devices have serial numbers like R58M12345AB and don't support emu commands.
+If you only have one emulator running, you can skip -s and just run adb emu kill. With multiple devices connected, adb will error out without -s.
+A killed emulator won't show up in adb devices after a few seconds. If one lingers as offline, run adb kill-server and then adb start-server to reset the connection.
+
+If you really did mean the Azure Developer CLI (azd), it has no equivalent for "instances." The closest is azd down, which tears down the Azure resources for an environment. Let me know if that's what you're after.
 
 Command-line switches: Use [Perfmon](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/perfmon) parameters to jump directly to specific views:• perfmon /sys — Performance Monitor
 
