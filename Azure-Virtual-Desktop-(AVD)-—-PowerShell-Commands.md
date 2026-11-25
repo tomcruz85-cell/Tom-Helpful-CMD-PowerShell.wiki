@@ -6,7 +6,7 @@ To manage AVD infrastructure, install the Az.DesktopVirtualization PowerShell mo
 
 (https://learn.microsoft.com/en-us/azure/virtual-desktop/cli-powershell) (Install-Module Az.DesktopVirtualization) and sign in (Connect-AzAccount).
 
-powershell
+**Use Powershell**
 ```
 Get-AzWvdSessionHost -ResourceGroupName "<RG>" -HostPoolName "<PoolName>"
 ```
