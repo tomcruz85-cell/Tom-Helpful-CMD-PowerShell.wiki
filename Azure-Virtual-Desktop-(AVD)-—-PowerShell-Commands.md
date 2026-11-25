@@ -65,3 +65,10 @@ Bash
 adb -s emulator-5554 emu kill
 ```
 
+Command-line switches: Use [Perfmon](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/perfmon) parameters to jump directly to specific views:• perfmon /sys — Performance Monitor
+
+• `perfmon /res` — Resource View
+
+• `perfmon /rel` — Reliability Monitor
+
+• `perfmon /report` — 60-second System Diagnostics report
