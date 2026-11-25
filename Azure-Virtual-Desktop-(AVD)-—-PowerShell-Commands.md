@@ -15,5 +15,10 @@ Get-AzWvdSessionHost -ResourceGroupName "<RG>" -HostPoolName "<PoolName>"
 • Enable or disable Drain Mode.powershell
 ```
 Update-AzWvdSessionHost -ResourceGroupName "<RG>" -HostPoolName "<PoolName>" -Name "<HostName>" -AllowNewSession:$false
+```
 
+• Prevents new users from connecting during maintenance ($true re-enables sessions).
+   List active user sessions.powershell
+```
+Get-AzWvdUserSession -ResourceGroupName "<RG>" -HostPoolName "<PoolName>"
 ```
