@@ -11,3 +11,9 @@ powershell
 Get-AzWvdSessionHost -ResourceGroupName "<RG>" -HostPoolName "<PoolName>"
 ```
 
+• Lists all session hosts in a pool, their availability, and whether drain mode is active.
+• Enable or disable Drain Mode.powershell
+```
+Update-AzWvdSessionHost -ResourceGroupName "<RG>" -HostPoolName "<PoolName>" -Name "<HostName>" -AllowNewSession:$false
+
+```
