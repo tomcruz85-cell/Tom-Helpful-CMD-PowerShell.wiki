@@ -72,3 +72,6 @@ Command-line switches: Use [Perfmon](https://learn.microsoft.com/en-us/windows-s
 • `perfmon /rel` — Reliability Monitor
 
 • `perfmon /report` — 60-second System Diagnostics report
+
+• `perfmon /sys` — Starts the Performance Monitor.
+
