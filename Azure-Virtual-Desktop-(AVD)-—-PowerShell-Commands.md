@@ -46,6 +46,7 @@ On the Windows Session Host (CMD / PowerShell)
 • `dsregcmd /status`: Verifies Entra ID (Azure AD) join and single sign-on (SSO) health.
 
 Restart the ADB server.
+
 Bash
 ```
 adb kill-server && adb start-server
@@ -53,6 +54,7 @@ adb kill-server && adb start-server
 
 • Fixes unresponsive or offline virtual devices.
 • List running emulators & devices.
+
 Bash
 ```
 adb devices
@@ -60,6 +62,7 @@ adb devices
 
 • Displays active instances and their ports (e.g., emulator-5554).
 • Shut down a running emulator cleanly.
+
 Bash
 ```
 adb -s emulator-5554 emu kill
