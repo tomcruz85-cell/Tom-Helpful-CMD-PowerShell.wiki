@@ -22,3 +22,44 @@ Update-AzWvdSessionHost -ResourceGroupName "<RG>" -HostPoolName "<PoolName>" -Na
 ```
 Get-AzWvdUserSession -ResourceGroupName "<RG>" -HostPoolName "<PoolName>"
 ```
+
+• Shows everyone currently logged into the host pool.
+• Force log off a user session.powershell
+```
+Remove-AzWvdUserSession -ResourceGroupName "<RG>" -HostPoolName "<PoolName>" -SessionHostName "<HostName>" -Id <SessionId>
+```
+
+• Terminates a stuck or idle user session.
+• Generate a new host registration token.powershell
+```
+New-AzWvdRegistrationInfo -ResourceGroupName "<RG>" -HostPoolName "<PoolName>" -ExpirationTime (Get-Date).AddHours(4)
+```
+
+• Creates a key required to join new VMs to an existing host pool.
+
+On the Windows Session Host (CMD / PowerShell)
+
+• `qwinsta (Query Session):` Lists active and disconnected RDP sessions directly on the local VM.
+• `rwinsta <SessionID>`: (Reset Session): Forcefully resets/logs off a hung session locally.
+• `dsregcmd /status`: Verifies Entra ID (Azure AD) join and single sign-on (SSO) health.
+
+Restart the ADB server.
+Bash
+```
+adb kill-server && adb start-server
+```
+
+• Fixes unresponsive or offline virtual devices.
+• List running emulators & devices.
+Bash
+```
+adb devices
+```
+
+• Displays active instances and their ports (e.g., emulator-5554).
+• Shut down a running emulator cleanly.
+Bash
+```
+adb -s emulator-5554 emu kill
+```
+
