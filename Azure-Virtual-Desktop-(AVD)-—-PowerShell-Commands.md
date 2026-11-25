@@ -100,7 +100,7 @@ If you only have one emulator running, you can skip -s and just run adb emu kill
 A killed emulator won't show up in adb devices after a few seconds. If one lingers as offline, run adb kill-server and then adb start-server to reset the connection.
 
 
-**Command-line switches:** Use [Perfmon](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/perfmon) parameters to jump directly to specific views:• perfmon /sys — Performance Monitor
+**Command-line switches:** Use [Perfmon](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/perfmon) parameters to jump directly to specific views:
 
 • `perfmon /res` — Resource View
 
