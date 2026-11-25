@@ -40,7 +40,9 @@ New-AzWvdRegistrationInfo -ResourceGroupName "<RG>" -HostPoolName "<PoolName>" -
 On the Windows Session Host (CMD / PowerShell)
 
 • `qwinsta (Query Session):` Lists active and disconnected RDP sessions directly on the local VM.
+
 • `rwinsta <SessionID>`: (Reset Session): Forcefully resets/logs off a hung session locally.
+
 • `dsregcmd /status`: Verifies Entra ID (Azure AD) join and single sign-on (SSO) health.
 
 Restart the ADB server.
