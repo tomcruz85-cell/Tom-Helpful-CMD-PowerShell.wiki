@@ -82,4 +82,4 @@ Try using different methods to access VM settings, and compare the results. Use 
 
 Source: https://learn.microsoft.com/en-us/troubleshoot/windows-server/virtualization/virtual-machine-settings-troubleshooting-guidance 
 
-I have created this article for convenience and it has helped me a fair amount. Still a work in progress.
+I have created this article for convenience and it has helped me a fair amount. Still a work in progress and am adapting this as a better troubleshooting guide from it's source content. 
