@@ -72,7 +72,13 @@ _** Note**_
 # Step 5: Compare results across multiple consoles and tools
 Try using different methods to access VM settings, and compare the results. Use the following tools:
 
-Hyper-V Manager
-Failover Cluster Manager
-System Center Virtual Machine Manager (SCVMM)
-Windows PowerShell
+* Hyper-V Manager
+
+* Failover Cluster Manager
+
+* System Center Virtual Machine Manager (SCVMM)
+
+* Windows PowerShell
+
+Source: https://learn.microsoft.com/en-us/troubleshoot/windows-server/virtualization/virtual-machine-settings-troubleshooting-guidance 
+I have created this article for convenience and it has helped me a fair amount. 
