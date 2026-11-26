@@ -1,3 +1,9 @@
+### Still in progress! - Tom, Finish this
+
+**From,**
+
+**Tom**
+
 "AVD server" usually refers to either Azure Virtual Desktop (AVD) session hosts or the Android Virtual Device (AVD) / ADB emulator server. The most commonly used commands for both are outlined below:
 
 # 1. Azure Virtual Desktop (AVD) — PowerShell Commands
