@@ -24,12 +24,14 @@ Get-AzWvdUserSession -ResourceGroupName "<RG>" -HostPoolName "<PoolName>"
 ```
 
 • Shows everyone currently logged into the host pool.
+
 • Force log off a user session.powershell
 ```
 Remove-AzWvdUserSession -ResourceGroupName "<RG>" -HostPoolName "<PoolName>" -SessionHostName "<HostName>" -Id <SessionId>
 ```
 
 • Terminates a stuck or idle user session.
+
 • Generate a new host registration token.powershell
 ```
 New-AzWvdRegistrationInfo -ResourceGroupName "<RG>" -HostPoolName "<PoolName>" -ExpirationTime (Get-Date).AddHours(4)
@@ -53,6 +55,7 @@ adb kill-server && adb start-server
 ```
 
 • Fixes unresponsive or offline virtual devices.
+
 • List running emulators & devices.
 
 Bash
@@ -61,6 +64,7 @@ adb devices
 ```
 
 • Displays active instances and their ports (e.g., emulator-5554).
+
 • Shut down a running emulator cleanly.
 
 Bash
