@@ -107,7 +107,7 @@ Your very long line of code that you do not want to wrap goes here...
 </pre>
 ```
 
-Command-line switches: Use [Perfmon](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/perfmon) parameters to jump directly to specific views:• perfmon /sys — Performance Monitor
+Command-line switches: Use [Perfmon](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/perfmon) parameters to jump directly to specific views:
 
 • `perfmon /res` — Resource View
 
